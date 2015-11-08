@@ -2,7 +2,7 @@
 {|
 |colspan="2"|'''[[API Reference|Table of Contents]]'''
 |-
-|colspan="2"|'''[[Core]]'''
+|colspan="2"|'''[[Core|Core]]''' (d3)
 |-
 |[[Selections]]
 |[[Transitions]]
@@ -19,7 +19,7 @@
 |[[Math]]
 |[[Internals]]
 |-
-|colspan="2"|'''[[Scales]]'''
+|colspan="2"|'''[[Scales]]''' (d3.scales)
 |-
 |[[Quantitative Scales|Quantitative]]
 |[[Ordinal Scales|Ordinal]]
@@ -27,7 +27,7 @@
 |[[Time Scales|Time]]
 |
 |-
-|colspan="2"|'''[[SVG]]'''
+|colspan="2"|'''[[SVG]]''' (d3.svg)
 |-
 |[[SVG-Shapes|Shapes]]
 |[[SVG-Axes|Axes]]
@@ -35,7 +35,7 @@
 |[[SVG-Controls|Controls]]
 |
 |-
-|colspan="2"|'''[[Time]]'''
+|colspan="2"|'''[[Time]]''' (d3.time)
 |-
 |[[Time Formatting|Formatting]]
 |[[Time Scales|Scales]]
@@ -43,7 +43,7 @@
 |[[Time Intervals|Intervals]]
 |
 |-
-|colspan="2"|'''[[Layouts]]'''
+|colspan="2"|'''[[Layouts]]''' (d3.layout)
 |-
 |[[Bundle-Layout|Bundle]]
 |[[Chord-Layout|Chord]]
@@ -63,7 +63,7 @@
 |[[Tree-Layout|Tree]]
 |[[Treemap-Layout|Treemap]]
 |-
-|colspan="2"|'''[[Geo|Geography]]'''
+|colspan="2"|'''[[Geo|Geography]]''' (d3.geo)
 |-
 |[[Geo-Paths|Paths]]
 |[[Geo-Projections|Projections]]
@@ -71,15 +71,15 @@
 |[[Geo-Streams|Streams]]
 |
 |-
-|colspan="2"|'''[[Geometry]]'''
+|colspan="2"|'''[[Geometry]]''' (d3.geom)
 |-
 |[[Voronoi-Geom|Voronoi]]
 |[[Quadtree-Geom|Quadtree]]
 |-
 |[[Hull-Geom|Hull]]
-|[[Polygon|Polygon-Geom]]
+|[[Polygon-Geom|Polygon]]
 |-
-|colspan="2"|'''[[Behaviors]]'''
+|colspan="2"|'''[[Behaviors]]''' ((d3.behavior)
 |-
 |[[Drag-Behavior|Drag]]
 |[[Zoom-Behavior|Zoom]]
