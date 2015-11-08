@@ -3,52 +3,44 @@
 {|
 !align="left" colspan="2"|[[Core|Core]] (d3)
 |-
-|› [[Selections]]
-|› [[Transitions]]
+|[[Selections]]
+|[[Transitions]]
 |-
-|› [[Arrays]]
-|› [[Requests]]
+|[[Arrays]]
+|[[Requests]]
 |-
-|› [[Formatting]]
-|› [[Localization]]
+|[[Formatting]]
+|[[Localization]]
 |-
-|› [[Colors]]
-|› [[Namespaces]]
+|[[Colors]]
+|[[Namespaces]]
 |-
-|› [[Math]]
-|› [[Internals]]
-|-
-|colspan="2"|
+|[[Math]]
+|[[Internals]]
 |-
 !align="left" colspan="2"|[[Scales]] (d3.scale)
 |-
-|› [[Quantitative Scales|Quantitative]]
-|› [[Ordinal Scales|Ordinal]]
+|[[Quantitative Scales|Quantitative]]
+|[[Ordinal Scales|Ordinal]]
 |-
-|› [[Time Scales|Time]]
+|[[Time Scales|Time]]
 |
-|-
-|colspan="2"|
 |-
 !align="left" colspan="2"|[[SVG]] (d3.svg)
 |-
-|› [[SVG-Shapes|Shapes]]
-|› [[SVG-Axes|Axes]]
+|[[SVG-Shapes|Shapes]]
+|[[SVG-Axes|Axes]]
 |-
-|› [[SVG-Controls|Controls]]
+|[[SVG-Controls|Controls]]
 |
-|-
-|colspan="2"|
 |-
 !align="left" colspan="2"|'''[[Time]]''' (d3.time)
 |-
-|› [[Time Formatting|Formatting]]
-|› [[Time Scales|Scales]]
+|[[Time Formatting|Formatting]]
+|[[Time Scales|Scales]]
 |-
-|› [[Time Intervals|Intervals]]
+|[[Time Intervals|Intervals]]
 |
-|-
-|colspan="2"|
 |-
 !align="left" colspan="2"|[[Layouts]] (d3.layout)
 |-
@@ -70,8 +62,6 @@
 |[[Tree-Layout|Tree]]
 |[[Treemap-Layout|Treemap]]
 |-
-|colspan="2"|
-|-
 !align="left" colspan="2"|[[Geo|Geography]] (d3.geo)
 |-
 |[[Geo-Paths|Paths]]
@@ -79,8 +69,6 @@
 |-
 |[[Geo-Streams|Streams]]
 |
-|-
-|colspan="2"|
 |-
 !align="left" colspan="2"|[[Geometry]] (d3.geom)
 |-
@@ -90,9 +78,7 @@
 |[[Hull-Geom|Hull]]
 |[[Polygon-Geom|Polygon]]
 |-
-|colspan="2"|
-|-
-!align="left" colspan="2"|[[Behaviors]] ((d3.behavior)
+!align="left" colspan="2"|[[Behaviors]] (d3.behavior)
 |-
 |[[Drag-Behavior|Drag]]
 |[[Zoom-Behavior|Zoom]]
