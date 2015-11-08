@@ -1,7 +1,7 @@
-=== API ===
-
-[[API Reference|Table of Contents]]
+=== API Reference ===
 {|
+|colspan="2"|'''[[API Reference|Table of Contents]]'''
+|-
 |colspan="2"|'''[[Core]]'''
 |-
 |[[Selections]]
@@ -18,38 +18,44 @@
 |-
 |[[Math]]
 |[[Internals]]
-|}
-{|
+|-
 |colspan="2"|'''[[Scales]]'''
 |-
 |[[Quantitative Scales|Quantitative]]
 |[[Ordinal Scales|Ordinal]]
 |-
 |[[Time Scales|Time]]
-|}
-
-
-* [[SVG]]
-** [[Shapes|SVG-Shapes]]
-** [[Axes|SVG-Axes]]
-** [[Controls|SVG-Controls]]
-* [[Time]]
-** [[Formatting|Time Formatting]]
-** [[Scales|Time Scales]]
-** [[Intervals|Time Intervals]]
-* [[Layouts]]
-** [[Bundle|Bundle-Layout]]
-** [[Chord|Chord-Layout]]
-** [[Cluster|Cluster-Layout]]
-** [[Force|Force-Layout]]
-** [[Hierarchy|Hierarchy-Layout]]
-** [[Histogram|Histogram-Layout]]
-** [[Pack|Pack-Layout]]
-** [[Partition|Partition-Layout]]
-** [[Pie|Pie-Layout]]
-** [[Stack|Stack-Layout]]
-** [[Tree|Tree-Layout]]
-** [[Treemap|Treemap-Layout]]
+|
+|-
+|colspan="2"|'''[[SVG]]'''
+|-
+|[[Shapes|SVG-Shapes]]
+|[[Axes|SVG-Axes]]
+|-
+|[[Controls|SVG-Controls]]
+|
+|-
+|colspan="2"|'''[[Time]]'''
+|-
+|[[Formatting|Time Formatting]]
+|[[Scales|Time Scales]]
+|-
+|[[Intervals|Time Intervals]]
+|
+|-
+|colspan="2"|'''[[Layouts]]'''
+|[[Bundle|Bundle-Layout]]
+|[[Chord|Chord-Layout]]
+|[[Cluster|Cluster-Layout]]
+|[[Force|Force-Layout]]
+|[[Hierarchy|Hierarchy-Layout]]
+|[[Histogram|Histogram-Layout]]
+|[[Pack|Pack-Layout]]
+|[[Partition|Partition-Layout]]
+|[[Pie|Pie-Layout]]
+|[[Stack|Stack-Layout]]
+|[[Tree|Tree-Layout]]
+|[[Treemap|Treemap-Layout]]
 * [[Geography|Geo]]
 ** [[Paths|Geo-Paths]]
 ** [[Projections|Geo-Projections]]
