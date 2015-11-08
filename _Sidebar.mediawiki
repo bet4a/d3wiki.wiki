@@ -1,4 +1,4 @@
-=== API Reference ===
+==== API Reference ====
 {|
 |colspan="2"|'''[[API Reference|Table of Contents]]'''
 |-
@@ -29,46 +29,62 @@
 |-
 |colspan="2"|'''[[SVG]]'''
 |-
-|[[Shapes|SVG-Shapes]]
-|[[Axes|SVG-Axes]]
+|[[SVG-Shapes|Shapes]]
+|[[SVG-Axes|Axes]]
 |-
-|[[Controls|SVG-Controls]]
+|[[SVG-Controls|Controls]]
 |
 |-
 |colspan="2"|'''[[Time]]'''
 |-
-|[[Formatting|Time Formatting]]
-|[[Scales|Time Scales]]
+|[[Time Formatting|Formatting]]
+|[[Time Scales|Scales]]
 |-
-|[[Intervals|Time Intervals]]
+|[[Time Intervals|Intervals]]
 |
 |-
 |colspan="2"|'''[[Layouts]]'''
-|[[Bundle|Bundle-Layout]]
-|[[Chord|Chord-Layout]]
-|[[Cluster|Cluster-Layout]]
-|[[Force|Force-Layout]]
-|[[Hierarchy|Hierarchy-Layout]]
-|[[Histogram|Histogram-Layout]]
-|[[Pack|Pack-Layout]]
-|[[Partition|Partition-Layout]]
-|[[Pie|Pie-Layout]]
-|[[Stack|Stack-Layout]]
-|[[Tree|Tree-Layout]]
-|[[Treemap|Treemap-Layout]]
-* [[Geography|Geo]]
-** [[Paths|Geo-Paths]]
-** [[Projections|Geo-Projections]]
-** [[Streams|Geo-Streams]]
-* [[Geometry]]
-** [[Voronoi|Voronoi-Geom]]
-** [[Quadtree|Quadtree-Geom]]
-** [[Hull|Hull-Geom]]
-** [[Polygon|Polygon-Geom]]
-* [[Behaviors]]
-** [[Drag|Drag-Behavior]]
-** [[Zoom|Zoom-Behavior]]
+|-
+|[[Bundle-Layout|Bundle]]
+|[[Chord-Layout|Chord]]
+|-
+|[[Cluster-Layout|Cluster]]
+|[[Force-Layout|Force]]
+|-
+|[[Hierarchy-Layout|Hierarchy]]
+|[[Histogram-Layout|Histogram]]
+|-
+|[[Pack-Layout|Pack]]
+|[[Partition-Layout|Partition]]
+|-
+|[[Pie-Layout|Pie]]
+|[[Stack-Layout|Stack]]
+|-
+|[[Tree-Layout|Tree]]
+|[[Treemap-Layout|Treemap]]
+|-
+|colspan="2"|'''[[Geo|Geography]]'''
+|-
+|[[Geo-Paths|Paths]]
+|[[Geo-Projections|Projections]]
+|-
+|[[Geo-Streams|Streams]]
+|
+|-
+|colspan="2"|'''[[Geometry]]'''
+|-
+|[[Voronoi-Geom|Voronoi]]
+|[[Quadtree-Geom|Quadtree]]
+|-
+|[[Hull-Geom|Hull]]
+|[[Polygon|Polygon-Geom]]
+|-
+|colspan="2"|'''[[Behaviors]]'''
+|-
+|[[Drag-Behavior|Drag]]
+|[[Zoom-Behavior|Zoom]]
+|}
 
-**Resources**
-* [[Tutorials and Talks|Tutorials]]
-* [[Examples Gallery|Gallery]]
+==== Resources ====
+* [[Tutorials|Tutorials and Talks]]
+* [[Gallery|Examples Gallery]]
