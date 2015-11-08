@@ -1,7 +1,7 @@
 **API Reference**
-* [Core]
-* [Scales]
-* [SVG]
-* [Time]
-* [Geography]
-* [Behaviors]
+* [[Core]]
+* [[Scales]]
+* [[SVG]]
+* [[Time]]
+* [[Geometry]]
+* [[Behaviors]]
