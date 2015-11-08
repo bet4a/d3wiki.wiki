@@ -4,67 +4,67 @@
 |-
 |colspan="2"|'''[[Core]]''' (d3)
 |-
-|› [[Selections]]<br/>
-› [[Arrays]]<br/>
-› [[Formatting]]<br/>
-› [[Localization]]<br/>
-› [[Math]]
-|› [[Transitions]]<br/>
-› [[Requests]]<br/>
-› [[Colors]]<br/>
-› [[Namespaces]]<br/>
-› [[Internals]]
+|· [[Selections]]<br/>
+· [[Arrays]]<br/>
+· [[Formatting]]<br/>
+· [[Localization]]<br/>
+· [[Math]]
+|· [[Transitions]]<br/>
+· [[Requests]]<br/>
+· [[Colors]]<br/>
+· [[Namespaces]]<br/>
+· [[Internals]]
 |-
 |colspan="2"|'''[[Scales]]''' (d3.scale)
 |-
-|› [[Quantitative Scales|Quantitative]]<br/>
-› [[Time Scales|Time]]
-|valign="top"|› [[Ordinal Scales|Ordinal]]
+|· [[Quantitative Scales|Quantitative]]<br/>
+· [[Time Scales|Time]]
+|valign="top"|· [[Ordinal Scales|Ordinal]]
 |-
 |colspan="2"|'''[[SVG]]''' (d3.svg)
 |-
-|› [[SVG-Shapes|Shapes]]<br/>
-› [[SVG-Controls|Controls]]
-|valign="top"|› [[SVG-Axes|Axes]]
+|· [[SVG-Shapes|Shapes]]<br/>
+· [[SVG-Controls|Controls]]
+|valign="top"|· [[SVG-Axes|Axes]]
 |-
 |colspan="2"|'''[[Time]]''' (d3.time)
 |-
-|› [[Time Formatting|Formatting]]<br/>
-› [[Time Intervals|Intervals]]
-|valign="top"|› [[Time Scales|Scales]]
+|· [[Time Formatting|Formatting]]<br/>
+· [[Time Intervals|Intervals]]
+|valign="top"|· [[Time Scales|Scales]]
 |-
 |colspan="2"|'''[[Layouts]]''' (d3.layout)
 |-
-|› [[Bundle-Layout|Bundle]]<br/>
-› [[Cluster-Layout|Cluster]]<br/>
-› [[Hierarchy-Layout|Hierarchy]]<br/>
-› [[Pack-Layout|Pack]]<br/>
-› [[Pie-Layout|Pie]]<br/>
-› [[Tree-Layout|Tree]]
-|› [[Chord-Layout|Chord]]<br/>
-› [[Force-Layout|Force]]<br/>
-› [[Histogram-Layout|Histogram]]<br/>
-› [[Partition-Layout|Partition]]<br/>
-› [[Stack-Layout|Stack]]<br/>
-› [[Treemap-Layout|Treemap]]
+|· [[Bundle-Layout|Bundle]]<br/>
+· [[Cluster-Layout|Cluster]]<br/>
+· [[Hierarchy-Layout|Hierarchy]]<br/>
+· [[Pack-Layout|Pack]]<br/>
+· [[Pie-Layout|Pie]]<br/>
+· [[Tree-Layout|Tree]]
+|· [[Chord-Layout|Chord]]<br/>
+· [[Force-Layout|Force]]<br/>
+· [[Histogram-Layout|Histogram]]<br/>
+· [[Partition-Layout|Partition]]<br/>
+· [[Stack-Layout|Stack]]<br/>
+· [[Treemap-Layout|Treemap]]
 |-
 |colspan="2"|'''[[Geo|Geography]]''' (d3.geo)
 |-
-|› [[Geo-Paths|Paths]]<br/>
-› [[Geo-Streams|Streams]]
-|valign="top"|› [[Geo-Projections|Projections]]
+|· [[Geo-Paths|Paths]]<br/>
+· [[Geo-Streams|Streams]]
+|valign="top"|· [[Geo-Projections|Projections]]
 |-
 |colspan="2"|'''[[Geometry]]''' (d3.geom)
 |-
-|› [[Hull-Geom|Hull]]<br/>
-› [[Quadtree-Geom|Quadtree]]
-|› [[Voronoi-Geom|Voronoi]]<br/>
-› [[Polygon-Geom|Polygon]]
+|· [[Hull-Geom|Hull]]<br/>
+· [[Quadtree-Geom|Quadtree]]
+|· [[Voronoi-Geom|Voronoi]]<br/>
+· [[Polygon-Geom|Polygon]]
 |-
 |colspan="2"|'''[[Behaviors]]''' (d3.behavior) 
 |-
-|› [[Drag-Behavior|Drag]]
-|› [[Zoom-Behavior|Zoom]]
+|· [[Drag-Behavior|Drag]]
+|· [[Zoom-Behavior|Zoom]]
 |}
 
 ==== Resources ====
