@@ -1,4 +1,4 @@
-**API Reference**
+**[[API Reference]]**
 * [[Core]]
   * [[Selections]]
   * [[Transitions]]
@@ -47,3 +47,7 @@
 * [[Behaviors]]
   * [[Drag|Drag-Behavior]]
   * [[Zoom|Zoom-Behavior]]
+
+**Resources**
+* [[Tutorials and Talks|Tutorials]]
+* [[Examples Gallery|Gallery]]
