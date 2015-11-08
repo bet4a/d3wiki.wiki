@@ -5,11 +5,11 @@
 |colspan="2"|'''[[Core]]''' (d3)
 |-
 |• [[Selections]]<br/>
-• [[Arrays]]<br/>
+• [[Transitions]]<br/>
 • [[Formatting]]<br/>
 • [[Localization]]<br/>
 • [[Namespaces]]
-|• [[Transitions]]<br/>
+|• [[Arrays]]<br/>
 • [[Requests]]<br/>
 • [[Colors]]<br/>
 • [[Math]]<br/>
