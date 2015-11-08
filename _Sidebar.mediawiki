@@ -1,6 +1,7 @@
-==== API Reference ====
-[[API Reference|API Table of Contents]]
+=== API Reference ===
 {|
+|colspan="2"|======[[API Reference|Table of Contents]]======
+|-
 |colspan="2"|======[[Core|Core (d3)]]======
 |-
 |[[Selections]]
@@ -84,6 +85,6 @@
 |[[Zoom-Behavior|Zoom]]
 |}
 
-==== Resources ====
+=== Resources ===
 * [[Tutorials|Tutorials and Talks]]
 * [[Gallery|Examples Gallery]]
