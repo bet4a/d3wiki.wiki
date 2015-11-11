@@ -1,30 +1,30 @@
-== [[Core|d3 (Core)]] ==
-=== [[Selections]] ===
-==== [[Selections#selecting-elements|Selecting Elements]] ====
+== d3 (Core) [[Core|→]] ==
+=== Selections [[Selections|→]] ===
+==== Selecting Elements [[Selections#selecting-elements|→]] ====
 * <tt>d3.[[Selections#d3_select|select]](''selection''|''node'')</tt> — subselect a descendant element for each selected element
 * <tt>d3.[[Selections#d3_selectAll|selectAll]](''selection''|''node'')</tt> — subselect multiple descendants for each selected element
-==== [[Selections#operating-on-selections|Operating on Selections]] ====
-===== [[Selections#content|Content]] =====
+==== Operating on Selections [[Selections#operating-on-selections|→]] ====
+===== Content [[Selections#content|→]] =====
 * <tt>selection.[[Selections#attr|attr]](''name''<nowiki>[</nowiki>, ''value''])</tt> — get or set attribute values
 * <tt>selection.[[Selections#classed|classed]](''name''<nowiki>[</nowiki>, ''value''])</tt> — add or remove CSS classes
 * <tt>selection.[[Selections#style|style]](''name''<nowiki>[</nowiki>, ''value''<nowiki>[</nowiki>, ''priority'']])</tt> — get or set style properties
 * <tt>selection.[[Selections#property|property]](''name''<nowiki>[</nowiki>, ''value''])</tt> — get or set raw properties
 * <tt>selection.[[Selections#text|text]](<nowiki>[</nowiki>''value''])</tt> — get or set text content
 * <tt>selection.[[Selections#html|html]](<nowiki>[</nowiki>''value''])</tt> — get or set inner HTML content
-===== [[Selections#data|Data]] =====
+===== Data [[Selections#data|→]] =====
 * <tt>selection.[[Selections#data|data]](<nowiki>[</nowiki>''values''<nowiki>[</nowiki>, ''key'']])</tt> — get or set data for a group of elements, while computing a relational join
 * <tt>selection.[[Selections#enter|enter]]()</tt> — returns placeholders for missing elements
 * <tt>selection.[[Selections#exit|exit]]()</tt> — returns elements that are no longer needed
 * <tt>selection.[[Selections#datum|datum]](<nowiki>[</nowiki>''value''])</tt> — get or set data for individual elements, without computing a join
 * <tt>selection.[[Selections#sort|sort]](<nowiki>[</nowiki>''comparator''])</tt> — sort elements in the document based on data
 * <tt>selection.[[Selections#order|order]]()</tt> — reorders elements in the document to match the selection
-===== [[Selections#animation--interaction|Animation & Interaction]] =====
+===== Animation & Interaction [[Selections#animation--interaction|→]] =====
 * <tt>selection.[[Selections#on|on]](''type''<nowiki>[</nowiki>, ''listener'']<nowiki>[</nowiki>, ''capture''])</tt> — add or remove event listeners for interaction
 * <tt>d3.[[Selections#d3_event|event]]</tt> — access the current user event for interaction
 * <tt>d3.[[Selections#d3_mouse|mouse]](''container'')</tt> — gets the mouse position relative to a specified container
 
-=== [[Transitions]] ===
-==== [[Transitions#starting-transitions|Starting Transitions]] ====
+=== Transitions [[Transitions|→]] ===
+==== Starting Transitions [[Transitions#starting-transitions|→]] ====
 * <tt>d3.[[Transitions#d3_transition|transition]](<nowiki>[</nowiki>''selection''], <nowiki>[</nowiki>''selection''])</tt> — start an animated transition
 * <tt>transition.[[Transitions#delay|delay]](<nowiki>[</nowiki>''delay''])</tt> — specify per-element delay in milliseconds
 * <tt>transition.[[Transitions#duration|duration]](<nowiki>[</nowiki>''duration''])</tt> — specify per-element duration in milliseconds
