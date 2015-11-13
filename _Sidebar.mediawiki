@@ -1,6 +1,6 @@
 ==== API Reference ====
 {| border="0"
-|colspan="2"|'''[[APIMaster|Table of Contents]]'''
+|colspan="2"|'''[[APIMasterMarkdown|Table of Contents]]'''
 |-
 |colspan="2"|'''[[API Reference|Old Table of Contents]]'''
 |-
