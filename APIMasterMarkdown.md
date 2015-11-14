@@ -33,6 +33,7 @@ See one of:
 * [Geography](#d3geo-geography) - project spherical coordinates, latitude & longitude math
 * [Geometry](#d3geom-geometry) - utilities for 2D geometry, such as Voronoi diagrams and quadtrees
 * [Layouts](#d3layout-layouts) - derive secondary data for positioning elements
+
 ---
 ## [d3 (Core)](core)
 
