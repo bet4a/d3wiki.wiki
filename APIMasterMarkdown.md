@@ -179,8 +179,22 @@ See one of:
 * <code>[<var>map</var>.**size**](Arrays#map_size)()</code>: returns the number of entries in the map
 
 ##### [Sets](Arrays#sets)
+* <code>[d3.**set**](Arrays#d3_set)([<var>array</var>])</code>: a shim for ES6 sets, since objects are not hashes!
+* <code>[<var>set</var>.**has**](Arrays#set_has)(<var>value</var>)</code>: returns true if the set contains the specified value
+* <code>[<var>set</var>.**add**](Arrays#set_add)(<var>value</var>)</code>: adds the specified value
+* <code>[<var>set</var>.**remove**](Arrays#set_remove)(<var>value</var>)</code>: removes the specified value
+* <code>[<var>set</var>.**values**](Arrays#set_values)()</code>: returns the set’s array of values
+* <code>[<var>set</var>.**forEach**](Arrays#set_forEach)(<var>function</var>)</code>: calls the specified function for each value in the set
+* <code>[<var>set</var>.**empty**](Arrays#set_empty)()</code>: returns true if the set has at least one value
+* <code>[<var>set</var>.**size**](Arrays#set_size)()</code>: returns the number of values in the set
 
 #### [Array Operators](Arrays#array-operators)
+* <code>[d3.**merge**](Arrays#d3_merge)(<var>arrays</var>)</code>: merge multiple arrays into one array
+* <code>[d3.**range**](Arrays#d3_range)([<var>start</var>, ]<var>stop</var>[, <var>step</var>])</code>: generate a range of numeric values
+* <code>[d3.**permute**](Arrays#d3_permute)(<var>array</var>, <var>indexes</var>)</code>: reorder an array of elements according to an array of indexes
+* <code>[d3.**zip**](Arrays#d3_zip)(<var>arrays</var>...)</code>: transpose a variable number of arrays
+* <code>[d3.**transpose**](Arrays#d3_transpose)(<var>matrix</var>)</code>: transpose an array of arrays
+* <code>[d3.**pairs**](Arrays#d3_pairs)(<var>array</var>)</code>: returns an array of adjacent pairs of elements
 
 ##### [Nest](Arrays#nest)
 
