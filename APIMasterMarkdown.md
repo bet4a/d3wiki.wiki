@@ -1,3 +1,36 @@
+> [Wiki](Home) ▸ **API Reference**
+
+Everything in D3 is scoped under the `d3` namespace.
+
+D3 uses [semantic versioning](http://semver.org). You can find the current version of D3 as `d3.version`.
+
+See one of:
+
+* [Core](#d3-core): selections, transitions, data, localization, colors, etc.
+  * [Selections](#selections): manipulate elements in the current document
+    * [Selecting Elements](#selecting-elements)
+    * [Operating on Selections](#operating-on-selections)
+  * [Transitions](#transitions): interpolate attributes and styles smoothly over time
+    * [Starting Transitions](#starting-transitions)
+    * [Operating on Transitions](#operating-on-transitions)
+    * [Easing](#easing)
+    * [Timing](#timing)
+    * [Interpolation](#interpolation)
+  * [Arrays](#arrays): manipulate arrays and objects with ease
+    * [Ordering](#ordering)
+    * [Associative Arrays](#associative-arrays)
+    * [Array Operators](#array-operators)
+  * [Requests](#requests): load external data
+    * [XHR](#xhr)
+    * [Convenience Methods](#convenience-methods)
+* [Behaviors](#d3behavior-behaviors) - reusable interaction behaviors
+* [Geography](#d3geo-geography) - project spherical coordinates, latitude & longitude math
+* [Geometry](#d3geom-geometry) - utilities for 2D geometry, such as Voronoi diagrams and quadtrees
+* [Layouts](#d3layout-layouts) - derive secondary data for positioning elements
+* [Scales](#d3scale-scales) - convert between data and visual encodings
+* [SVG](#d3svg-svg) - utilities for creating Scalable Vector Graphics
+* [Time](#d3time-time) - parse or format times, compute calendar intervals, etc.
+
 ## [<samp>d3</samp> (Core)](core)
 
 ### [Selections](Selections)
