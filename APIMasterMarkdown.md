@@ -8,21 +8,15 @@ See one of:
 
 * [Core](#d3-core): selections, transitions, data, localization, colors, etc.
   * [Selections](#selections): manipulate elements in the current document
-    * [Selecting Elements](#selecting-elements)
-    * [Operating on Selections](#operating-on-selections)
   * [Transitions](#transitions): interpolate attributes and styles smoothly over time
-    * [Starting Transitions](#starting-transitions)
-    * [Operating on Transitions](#operating-on-transitions)
-    * [Easing](#easing)
-    * [Timing](#timing)
-    * [Interpolation](#interpolation)
   * [Arrays](#arrays): manipulate arrays and objects with ease
-    * [Ordering](#ordering)
-    * [Associative Arrays](#associative-arrays)
-    * [Array Operators](#array-operators)
   * [Requests](#requests): load external data
-    * [XHR](#xhr)
-    * [Convenience Methods](#convenience-methods)
+  * [Formatting](#formatting): convert numbers, dates and other objects to strings
+  * [Localization](#localization): control locale-specific behavior, such as number formatting
+  * [Colors](#colors): parse and manipulate colors; work with color spaces
+  * [Namespaces](#namespaces): extend D3's support for XML namespaces
+  * [Math](#math): miscellaneous mathematical functions
+  * [Internals](#internals): sundry utilities for extending D3
 * [Behaviors](#d3behavior-behaviors) - reusable interaction behaviors
 * [Geography](#d3geo-geography) - project spherical coordinates, latitude & longitude math
 * [Geometry](#d3geom-geometry) - utilities for 2D geometry, such as Voronoi diagrams and quadtrees
