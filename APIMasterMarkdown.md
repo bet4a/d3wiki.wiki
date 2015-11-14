@@ -131,3 +131,34 @@ See one of:
 * <code>[d3.**interpolateTransform**](Transitions#d3_interpolateTransform)(<var>a</var>, <var>b</var>)</code>: interpolate two 2D matrix transforms
 * <code>[d3.**interpolateZoom**](Transitions#d3_interpolateZoom)(<var>a</var>, <var>b</var>)</code>: zoom and pan between two points smoothly
 * <code>[d3.**interpolators**](Transitions#d3_interpolators)</code>: register a custom interpolator
+
+### [Arrays](arrays)
+#### [Ordering](Arrays#ordering)
+* <code>[d3.**ascending**](Arrays#d3_ascending)(<var>a</var>, <var>b</var>)</code>: compare two values for sorting
+* <code>[d3.**descending**](Arrays#d3_descending)(<var>a</var>, <var>b</var>)</code>: compare two values for sorting
+* <code>[d3.**min**](Arrays#d3_min)(<var>array</var>[, <var>accessor</var>])</code>: find the minimum value in an array
+* <code>[d3.**max**](Arrays#d3_max)(<var>array</var>[, <var>accessor</var>])</code>: find the maximum value in an array
+* <code>[d3.**extent**](Arrays#d3_extent)(<var>array</var>[, <var>accessor</var>])</code>: find the minimum and maximum value in an array
+* <code>[d3.**sum**](Arrays#d3_sum)(<var>array</var>[, <var>accessor</var>])</code>: compute the sum of an array of numbers
+* <code>[d3.**mean**](Arrays#d3_mean)(<var>array</var>[, <var>accessor</var>])</code>: compute the arithmetic mean of an array of numbers
+* <code>[d3.**median**](Arrays#d3_median)(<var>array</var>[, <var>accessor</var>])</code>: compute the median of an array of numbers (the 0.5-quantile)
+* <code>[d3.**quantile**](Arrays#d3_quantile)(<var>numbers</var>, <var>p</var>)</code>: compute a quantile for a sorted array of numbers
+* <code>[d3.**variance**](Arrays#d3_variance)(<var>array</var>[, <var>accessor</var>])</code>: compute the variance of an array of numbers
+* <code>[d3.**deviation**](Arrays#d3_deviation)(<var>array</var>[, <var>accessor</var>])</code>: compute the standard deviation of an array of numbers
+
+#### [Associative Arrays](Arrays#associative-arrays)
+
+##### [Maps](Arrays#maps)
+
+##### [Sets](Arrays#sets)
+
+#### [Array Operators](Arrays#array-operators)
+
+##### [Nest](Arrays#nest)
+
+### [Requests](Requests)
+
+#### [XHR](Requests#xhr)
+
+#### [Convenience Methods](Requests#convenience-methods)
+
