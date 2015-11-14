@@ -17,15 +17,24 @@ See one of:
   * [Namespaces](#namespaces): extend D3's support for XML namespaces
   * [Math](#math): miscellaneous mathematical functions
   * [Internals](#internals): sundry utilities for extending D3
+* [Scales](#d3scale-scales): convert between data and visual encodings
+  * [Quantitative Scales](#quantitative-scales): for continuous input domains, such as numbers
+  * [Ordinal Scales](#ordinal-scales): for discrete input domains, such as names or categories
+  * [Time Scales](#time-scales): for time domains
+* [SVG](#d3svg-svg): utilities for creating Scalable Vector Graphics
+  * [Shapes](#shapes): generate geometric shapes and primitives in SVG
+  * [Axes](#axes)]: generate standard axes for visualizations in SVG
+  * [Controls](#controls): generate standard interactive visualization controls in SVG
+* [Time](#d3time-time) - parse or format times, compute calendar intervals, etc.
+  * [Time Formatting](#time-formatting): convert between times and strings
+  * [Time Scales](#time-scales): compute visual encodings of times
+  * [Time Intervals](#time-intervals): perform simple time arithmetic
 * [Behaviors](#d3behavior-behaviors) - reusable interaction behaviors
 * [Geography](#d3geo-geography) - project spherical coordinates, latitude & longitude math
 * [Geometry](#d3geom-geometry) - utilities for 2D geometry, such as Voronoi diagrams and quadtrees
 * [Layouts](#d3layout-layouts) - derive secondary data for positioning elements
-* [Scales](#d3scale-scales) - convert between data and visual encodings
-* [SVG](#d3svg-svg) - utilities for creating Scalable Vector Graphics
-* [Time](#d3time-time) - parse or format times, compute calendar intervals, etc.
 
-## [<samp>d3</samp> (Core)](core)
+## [d3 (Core)](core)
 
 ### [Selections](Selections)
 
@@ -162,3 +171,50 @@ See one of:
 
 #### [Convenience Methods](Requests#convenience-methods)
 
+## [d3.scale (Scales)](Scales)
+
+### [Quantitative Scales](Quantitative-Scales)
+
+#### [Linear Scales](Quantitative-Scales#linear-scales)
+
+##### [Identity Scales](Quantitative-Scales#identity-scales)
+
+#### [Power Scales](Quantitative-Scales#power-scales)
+
+#### [Log Scales](Quantitative-Scales#log-scales)
+
+#### [Quantize Scales](Quantitative-Scales#quantize-scales)
+
+#### [Quantile Scales](Quantitative-Scales#quantile-scales)
+
+#### [Threshold Scales](Quantitative-Scales#threshold-scales)
+
+### [Ordinal Scales](Ordinal-Scales)
+
+#### [ColorBrewer](Ordinal-Scales#colorbrewer)
+
+### [Time Scales](Time-Scales)
+
+## [d3.svg (SVG)](SVG)
+
+### [Shapes](SVG-Shapes)
+
+#### [SVG Elements](SVG-Shapes#svg-elements)
+
+#### [Path Data Generators](SVG-Shapes#path-data-generators)
+
+### [Axes](SVG-Axes)
+
+#### [Axis](SVG-Axis#axis)
+
+### [Controls](SVG-Controls)
+
+#### [Brush](SVG-Controls#brush)
+
+## [d3.time (Time)](Time)
+
+### [Time Formatting](Time-Formatting)
+
+### [Time Scales](Time-Scales)
+
+### [Time Intervals](Time-Intervals)
