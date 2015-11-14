@@ -63,3 +63,44 @@
 ##### [Content](Transitions#content)
 * <code>[<var>transition</var>.**attr**](Transitions#attr)(<var>name</var>, <var>value</var>)</code>: smoothly transition to the new attribute value
 * <code>[<var>transition</var>.**attrTween**](Transitions#attr)(<var>name</var>, <var>tween</var>)</code>: smoothly transition between two attribute values
+* <code>[<var>transition</var>.**style**](Transitions#style)(<var>name</var>, <var>value</var>[, <var>priority</var>])</code>: smoothly transition to the new style property value
+* <code>[<var>transition</var>.**styleTween**](Transitions#styleTween)(<var>name</var>, <var>value</var>[, <var>priority</var>])</code>: smoothly transition between two style property values
+* <code>[<var>transition</var>.**text**](Transitions#text)(<var>value</var>)</code>: set the text content when the transition starts
+* <code>[<var>transition</var>.**tween**](Transitions#tween)(<var>name</var>, <var>factory</var>)</code>: specify a custom tween operator to run as part of the transition
+* <code>[<var>transition</var>.**remove**](Transitions#remove)()</code>: remove selected elements at the end of a transition
+
+##### [Subtransitions](Transitions#subtransitions)
+* <code>[<var>transition</var>.**select**](Transitions#select)(<var>selector</var>)</code>: start a transition on a descendant element for each selected element
+* <code>[<var>transition</var>.**selectAll**](Transitions#selectAll)(<var>selector</var>)</code>: start a transition on multiple descendants for each selected element
+* <code>[<var>transition</var>.**transition**](Transitions#transition)()</code>: when this transition ends, start another one on the same elements
+
+##### [Control](Transitions#control)
+* <code>[<var>transition</var>.**each**](Transitions#each)([<var>type</var>, ]<var>listener</var>)</code>: add a listener for transition end events
+* <code>[<var>transition</var>.**call**](Transitions#call)(<var>function</var>[, <var>arguments...</var>])</code>: call a function passing in the current transition
+* <code>[<var>transition</var>.**empty**](Transitions#empty)()</code>: returns true if the transition is empty
+* <code>[<var>transition</var>.**node**](Transitions#node)()</code>: returns the first node in the transition
+* <code>[<var>transition</var>.**size**](Transitions#size)()</code>: returns the number of elements in the selection
+
+#### [Easing](Transitions#easing)
+* <code>[d3.**ease**](Transitions#d3_ease)(<var>type</var>[, <var>arguments...</var>])</code>: customize transition timing
+* <code>[**ease**](Transitions#_ease)(<var>t</var>)</code>: a parametric easing function
+
+#### [Timers](Transitions#timers)
+* <code>[d3.**timer**](Transitions#d3_timer)(<var>function</var>[, <var>delay</var>[, <var>time</var>]]])</code>: start a custom animation timer
+* <code>[d3.timer.**flush**](Transitions#d3_timer_flush)()</code>: immediately execute any zero-delay timers
+
+#### [Interpolation](Transitions#interpolation)
+* <code>[d3.**interpolate**](Transitions#d3_interpolate)(<var>a</var>, <var>b</var>)</code>: interpolate two values
+* <code>[**interpolate**](Transitions#_interpolate)(<var>t</var>)</code>: a parametric interpolation function
+* <code>[d3.**interpolateNumber**](Transitions#d3_interpolateNumber)(<var>a</var>, <var>b</var>)</code>: interpolate two numbers
+* <code>[d3.**interpolateRound**](Transitions#d3_interpolateRound)(<var>a</var>, <var>b</var>)</code>: interpolate two integers
+* <code>[d3.**interpolateString**](Transitions#d3_interpolateString)(<var>a</var>, <var>b</var>)</code>: interpolate two strings
+* <code>[d3.**interpolateRgb**](Transitions#d3_interpolateRgb)(<var>a</var>, <var>b</var>)</code>: interpolate two RGB colors
+* <code>[d3.**interpolateHsl**](Transitions#d3_interpolateHsl)(<var>a</var>, <var>b</var>)</code>: interpolate two HSL colors
+* <code>[d3.**interpolateLab**](Transitions#d3_interpolateLab)(<var>a</var>, <var>b</var>)</code>: interpolate two L*a*b* colors
+* <code>[d3.**interpolateHcl**](Transitions#d3_interpolateHcl)(<var>a</var>, <var>b</var>)</code>: interpolate two HCL colors
+* <code>[d3.**interpolateArray**](Transitions#d3_interpolateArray)(<var>a</var>, <var>b</var>)</code>: interpolate two arrays of values
+* <code>[d3.**interpolateObject**](Transitions#d3_interpolateObject)(<var>a</var>, <var>b</var>)</code>: interpolate two arbitrary objects
+* <code>[d3.**interpolateTransform**](Transitions#d3_interpolateTransform)(<var>a</var>, <var>b</var>)</code>: interpolate two 2D matrix transforms
+* <code>[d3.**interpolateZoom**](Transitions#d3_interpolateZoom)(<var>a</var>, <var>b</var>)</code>: zoom and pan between two points smoothly
+* <code>[d3.**interpolators**](Transitions#d3_interpolators)</code>: register a custom interpolator
