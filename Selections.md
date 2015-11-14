@@ -1,20 +1,14 @@
  > [Wiki](Home) ▸ [[API Reference]] ▸ [[Core]] ▸ **Selections**
 
-#### Contents
-* [[Selecting Elements|Selections#selecting-elements]]
-  * *[[d3.select()|Selections#d3_select]]*
-  * *[[d3.selectAll()|Selections#d3_selectAll]]*
-* [[Operating on Selections|Selections#operating-on-selections]]
-  * [[Content|Selections#content]]
-    * *[[selection.attr()|Selections#attr]]*
-    * *[[selection.classed()|Selections#classed]]*
-    * *[[selection.style()|Selections#style]]*
-    * *[[selection.property()|Selections#property]]*
-    * *[[selection.text()|Selections#text]]*
-    * *[[selection.html()|Selections#html]]*
-  * [[Data|Selections#data]]
-    * *[[selection.data()|Selections#data]]*
-    * *[[selection.enter()|Selections#enter]]*
+#### Contents ####
+1. [Selecting Elements](#selecting-elements)
+1. [Operating on Selections](#operating-on-selections)
+  1. [Content](#content)
+  1. [Data](#data)
+  1. [Animation & Interaction](#animation--interaction)
+  1. [Subselections](#animation--interaction)
+  1. [Control](#subselections)
+  1. [Extension](#extension)
 
 ---
 
