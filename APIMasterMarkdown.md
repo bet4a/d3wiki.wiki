@@ -23,7 +23,7 @@ See one of:
   * [Time Scales](#time-scales): for time domains
 * [SVG](#d3svg-svg): utilities for creating Scalable Vector Graphics
   * [Shapes](#shapes): generate geometric shapes and primitives in SVG
-  * [Axes](#axes)]: generate standard axes for visualizations in SVG
+  * [Axes](#axes): generate standard axes for visualizations in SVG
   * [Controls](#controls): generate standard interactive visualization controls in SVG
 * [Time](#d3time-time) - parse or format times, compute calendar intervals, etc.
   * [Time Formatting](#time-formatting): convert between times and strings
@@ -154,10 +154,28 @@ See one of:
 * <code>[d3.**quantile**](Arrays#d3_quantile)(<var>numbers</var>, <var>p</var>)</code>: compute a quantile for a sorted array of numbers
 * <code>[d3.**variance**](Arrays#d3_variance)(<var>array</var>[, <var>accessor</var>])</code>: compute the variance of an array of numbers
 * <code>[d3.**deviation**](Arrays#d3_deviation)(<var>array</var>[, <var>accessor</var>])</code>: compute the standard deviation of an array of numbers
+* <code>[d3.**bisect**](Arrays#d3_bisect)(<var>array</var>, <var>x</var>[, <var>lo</var>[, <var>hi</var>]])</code>: search for a value in a sorted array
+* <code>[d3.**bisectRight**](Arrays#d3_bisectRight)(<var>array</var>, <var>x</var>[, <var>lo</var>[, <var>hi</var>]])</code>: search for a value in a sorted array
+* <code>[d3.**bisector**](Arrays#d3_bisector)(<var>accessor</var>||<var>comparator</var>)</code>: bisect using an accessor or comparator
+* <code>[d3.**shuffle**](Arrays#d3_shuffle)(<var>array</var>[, <var>lo</var>[, <var>hi</var>]])</code>: randomize the order of an array
 
 #### [Associative Arrays](Arrays#associative-arrays)
+* <code>[d3.**keys**](Arrays#d3_keys)(<var>object</var>)</code>: list the keys of an associative array
+* <code>[d3.**values**](Arrays#d3_values)(<var>object</var>)</code>: list the values of an associated array
+* <code>[d3.**entries**](Arrays#d3_entries)(<var>object</var>)</code>: list the key-value entries of an associative array
 
 ##### [Maps](Arrays#maps)
+* <code>[d3.**map**](Arrays#d3_map)([<var>object</var>][, <var>key</var>])</code>: a shim for ES6 maps, since objects are not hashes!
+* <code>[<var>map</var>.**has**](Arrays#map_has)(<var>key</var>)</code>: returns true if the map contains the specified key
+* <code>[<var>map</var>.**get**](Arrays#map_get)(<var>key</var>)</code>: returns the value for the specified key
+* <code>[<var>map</var>.**set**](Arrays#map_set)(<var>key</var>, <var>value</var>)</code>: sets the value for the specified key
+* <code>[<var>map</var>.**remove**](Arrays#map_remove)(<var>key</var>)</code>: removes the entry for specified key
+* <code>[<var>map</var>.**keys**](Arrays#map_keys)()</code>: returns the map’s array of keys
+* <code>[<var>map</var>.**values**](Arrays#map_values)()</code>: returns the map’s array of values
+* <code>[<var>map</var>.**entries**](Arrays#map_entries)()</code>: returns the map’s array of entries (key-values objects)
+* <code>[<var>map</var>.**forEach**](Arrays#map_forEach)(<var>function</var>)</code>: calls the specified function for each entry in the map
+* <code>[<var>map</var>.**empty**](Arrays#map_empty)()</code>: returns false if the map has at least one entry
+* <code>[<var>map</var>.**size**](Arrays#map_size)()</code>: returns the number of entries in the map
 
 ##### [Sets](Arrays#sets)
 
